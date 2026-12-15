@@ -1,46 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="638" viewBox="0 0 820 638">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="828" viewBox="0 0 900 828">
   <style>
-    text { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; font-size: 15px; fill: #c9d1d9; white-space: pre; }
-    .p { fill: #39d353; }
-    .d { fill: #58a6ff; }
-    .m { fill: #8b949e; }
-    .y { fill: #e3b341; }
+    text { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace; font-size: 14px; fill: #c9d1d9; white-space: pre; }
+    .bn { font-size: 16px; }
+    .p { fill: #39d353; } .d { fill: #58a6ff; } .m { fill: #8b949e; } .y { fill: #e3b341; } .w { fill: #f0f6fc; }
+    .g1 { fill: #56d364; } .g2 { fill: #2ea043; } .g3 { fill: #238636; }
     .t { fill: #8b949e; font-size: 13px; }
-    .cur { fill: #39d353; animation: blink 1s step-end infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
+    .ln { animation: show 0.3s ease-out backwards; }
+    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
   </style>
-
-  <rect width="820" height="638" rx="10" fill="#0d1117"/>
-  <rect width="820" height="36" rx="10" fill="#161b22"/>
-  <rect y="26" width="820" height="10" fill="#161b22"/>
-  <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
-  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
-  <circle cx="62" cy="18" r="6" fill="#27c93f"/>
-  <text x="410" y="23" text-anchor="middle" class="t">edain@server: ~</text>
-
-  <text x="24" y="70" xml:space="preserve"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ whoami</text>
-  <text x="24" y="92" xml:space="preserve">Edain — administrador de sistemas y desarrollador web</text>
-
-  <text x="24" y="136" xml:space="preserve"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ cat about.txt</text>
-  <text x="24" y="158" xml:space="preserve" class="m">&gt; Mantengo servidores, redes y equipos funcionando.</text>
-  <text x="24" y="180" xml:space="preserve" class="m">&gt; Desarrollo y optimizo aplicaciones web internas.</text>
-  <text x="24" y="202" xml:space="preserve" class="m">&gt; Si algo se repite dos veces, lo automatizo.</text>
-
-  <text x="24" y="246" xml:space="preserve"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ ls ~/skills/</text>
-  <text x="24" y="268" xml:space="preserve" class="d">infraestructura/   seguridad/   desarrollo/   bases-de-datos/</text>
-
-  <text x="24" y="312" xml:space="preserve"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ cat ~/skills/*</text>
-  <text x="24" y="334" xml:space="preserve"><tspan class="y">[infraestructura]</tspan>  Linux, Windows Server, Docker, Caddy, redes</text>
-  <text x="24" y="356" xml:space="preserve"><tspan class="y">[seguridad]</tspan>        antivirus empresarial, HTTPS, 2FA</text>
-  <text x="24" y="378" xml:space="preserve"><tspan class="y">[desarrollo]</tspan>       Python, JavaScript, HTML/CSS</text>
-  <text x="24" y="400" xml:space="preserve"><tspan class="y">[bases-de-datos]</tspan>   SQL, MySQL</text>
-
-  <text x="24" y="444" xml:space="preserve"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ ps aux | grep actual</text>
-  <text x="24" y="466" xml:space="preserve">edain  1337  optimizando-webapp-pedidos   <tspan class="p">[running]</tspan></text>
-  <text x="24" y="488" xml:space="preserve">edain  2048  migrando-servicios-a-https   <tspan class="p">[running]</tspan></text>
-
-  <text x="24" y="532" xml:space="preserve"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ cat contacto.txt</text>
-  <text x="24" y="554" xml:space="preserve">email → edain.hernandez.garcia@gmail.com</text>
-
-  <text x="24" y="598" xml:space="preserve"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ <tspan class="p">█<animate attributeName="fill-opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="1s" repeatCount="indefinite"/></tspan></text>
+  <rect width="900" height="828" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="899" height="36" rx="10" fill="#161b22"/>
+  <rect x="0.5" y="26" width="899" height="11" fill="#161b22"/>
+  <line x1="0" y1="37" x2="900" y2="37" stroke="#30363d"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/><circle cx="42" cy="18" r="6" fill="#ffbd2e"/><circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="23" text-anchor="middle" class="t">edain@server: ~ — bash — 100×41</text>
+    <text x="28" y="70" xml:space="preserve" class="ln" style="animation-delay:0.00s"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ echo $USER</text>
+  <text x="28" y="114" class="ln" style="animation-delay:0.08s;font-size:40px;font-weight:bold;fill:#39d353">Edain<tspan fill="#c9d1d9">_</tspan></text>
+  <text x="28" y="144" xml:space="preserve" class="ln" style="animation-delay:0.16s"><tspan class="w">Sysadmin</tspan><tspan class="m">  ·  </tspan><tspan class="w">Web Developer</tspan><tspan class="m">  ·  </tspan><tspan class="w">Automatización</tspan></text>
+  <text x="28" y="184" xml:space="preserve" class="ln" style="animation-delay:0.24s"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ neofetch</text>
+  <g class="ln" style="animation-delay:0.32s"><rect x="34" y="200" width="160" height="36" rx="5" fill="#0f2e19" stroke="#39d353" stroke-width="1.5"/><rect x="46" y="211" width="5" height="14" rx="1" fill="#2ea043"/><rect x="55" y="211" width="5" height="14" rx="1" fill="#2ea043"/><rect x="64" y="211" width="5" height="14" rx="1" fill="#2ea043"/><rect x="73" y="211" width="5" height="14" rx="1" fill="#2ea043"/><circle cx="144" cy="218" r="4" fill="#39d353"/><circle cx="160" cy="218" r="4" fill="#39d353"/><circle cx="176" cy="218" r="4" fill="#e3b341"/><rect x="34" y="244" width="160" height="36" rx="5" fill="#0f2e19" stroke="#39d353" stroke-width="1.5"/><rect x="46" y="255" width="5" height="14" rx="1" fill="#2ea043"/><rect x="55" y="255" width="5" height="14" rx="1" fill="#2ea043"/><rect x="64" y="255" width="5" height="14" rx="1" fill="#2ea043"/><rect x="73" y="255" width="5" height="14" rx="1" fill="#2ea043"/><circle cx="144" cy="262" r="4" fill="#39d353"/><circle cx="160" cy="262" r="4" fill="#39d353"/><circle cx="176" cy="262" r="4" fill="#e3b341"/><rect x="34" y="288" width="160" height="36" rx="5" fill="#0f2e19" stroke="#39d353" stroke-width="1.5"/><rect x="46" y="299" width="5" height="14" rx="1" fill="#2ea043"/><rect x="55" y="299" width="5" height="14" rx="1" fill="#2ea043"/><rect x="64" y="299" width="5" height="14" rx="1" fill="#2ea043"/><rect x="73" y="299" width="5" height="14" rx="1" fill="#2ea043"/><circle cx="144" cy="306" r="4" fill="#39d353"/><circle cx="160" cy="306" r="4" fill="#39d353"/><circle cx="176" cy="306" r="4" fill="#e3b341"/><line x1="114" y1="332" x2="114" y2="346" stroke="#39d353" stroke-width="1.5"/><line x1="74" y1="347" x2="154" y2="347" stroke="#39d353" stroke-width="2"/></g>
+  <text x="250" y="212" xml:space="preserve" class="ln" style="animation-delay:0.40s"><tspan class="p">edain</tspan><tspan class="w">@</tspan><tspan class="p">server</tspan></text>
+  <text x="250" y="232" xml:space="preserve" class="ln" style="animation-delay:0.48s"><tspan class="m">────────────────────────</tspan></text>
+  <text x="250" y="252" xml:space="preserve" class="ln" style="animation-delay:0.56s"><tspan class="y">Rol</tspan>:       Administrador de sistemas</text>
+  <text x="250" y="272" xml:space="preserve" class="ln" style="animation-delay:0.64s"><tspan class="y">Enfoque</tspan>:   Infraestructura y desarrollo web</text>
+  <text x="250" y="292" xml:space="preserve" class="ln" style="animation-delay:0.72s"><tspan class="y">OS</tspan>:        Linux · Windows Server</text>
+  <text x="250" y="312" xml:space="preserve" class="ln" style="animation-delay:0.80s"><tspan class="y">Shell</tspan>:     bash · PowerShell</text>
+  <text x="250" y="332" xml:space="preserve" class="ln" style="animation-delay:0.88s"><tspan class="y">Ubicación</tspan>: México</text>
+  <text x="250" y="352" xml:space="preserve" class="ln" style="animation-delay:0.96s"><tspan class="y">Uptime</tspan>:    siempre aprendiendo</text>
+  <rect class="ln" style="animation-delay:1.04s" x="250" y="364" width="22" height="14" rx="2" fill="#e5534b"/>
+  <rect class="ln" style="animation-delay:1.04s" x="276" y="364" width="22" height="14" rx="2" fill="#e3b341"/>
+  <rect class="ln" style="animation-delay:1.04s" x="302" y="364" width="22" height="14" rx="2" fill="#39d353"/>
+  <rect class="ln" style="animation-delay:1.04s" x="328" y="364" width="22" height="14" rx="2" fill="#58a6ff"/>
+  <rect class="ln" style="animation-delay:1.04s" x="354" y="364" width="22" height="14" rx="2" fill="#bc8cff"/>
+  <rect class="ln" style="animation-delay:1.04s" x="380" y="364" width="22" height="14" rx="2" fill="#39c5cf"/>
+  <rect class="ln" style="animation-delay:1.04s" x="406" y="364" width="22" height="14" rx="2" fill="#c9d1d9"/>
+  <rect class="ln" style="animation-delay:1.04s" x="432" y="364" width="22" height="14" rx="2" fill="#6e7681"/>
+  <text x="28" y="402" xml:space="preserve" class="ln" style="animation-delay:1.12s"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ cat ~/skills/* --stack</text>
+  <text x="28" y="430" xml:space="preserve" class="ln" style="animation-delay:1.20s"><tspan class="y">[infraestructura] </tspan><tspan class="m"></tspan>Linux  <tspan class="m">·  </tspan>Windows Server  <tspan class="m">·  </tspan>Docker  <tspan class="m">·  </tspan>Caddy  <tspan class="m">·  </tspan>Redes  </text>
+  <text x="28" y="450" xml:space="preserve" class="ln" style="animation-delay:1.28s"><tspan class="y">[seguridad]       </tspan><tspan class="m"></tspan>Antivirus empresarial  <tspan class="m">·  </tspan>HTTPS / TLS  <tspan class="m">·  </tspan>2FA  <tspan class="m">·  </tspan>Hardening  </text>
+  <text x="28" y="470" xml:space="preserve" class="ln" style="animation-delay:1.36s"><tspan class="y">[desarrollo]      </tspan><tspan class="m"></tspan>Python  <tspan class="m">·  </tspan>JavaScript  <tspan class="m">·  </tspan>HTML/CSS  </text>
+  <text x="28" y="490" xml:space="preserve" class="ln" style="animation-delay:1.44s"><tspan class="y">[datos]           </tspan><tspan class="m"></tspan>SQL  <tspan class="m">·  </tspan>MySQL  </text>
+  <text x="28" y="510" xml:space="preserve" class="ln" style="animation-delay:1.52s"><tspan class="y">[herramientas]    </tspan><tspan class="m"></tspan>Git  <tspan class="m">·  </tspan>GitHub  <tspan class="m">·  </tspan>VS Code  </text>
+  <text x="28" y="546" xml:space="preserve" class="ln" style="animation-delay:1.60s"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ systemctl status proyectos</text>
+  <text x="28" y="574" xml:space="preserve" class="ln" style="animation-delay:1.68s"><tspan class="p">● </tspan>webapp-pedidos      <tspan class="p">active (running)</tspan><tspan class="m">   optimizando velocidad y rendimiento</tspan></text>
+  <text x="28" y="594" xml:space="preserve" class="ln" style="animation-delay:1.76s"><tspan class="p">● </tspan>https-migration     <tspan class="p">active (running)</tspan><tspan class="m">   migrando servicios a HTTPS con Caddy</tspan></text>
+  <text x="28" y="614" xml:space="preserve" class="ln" style="animation-delay:1.84s"><tspan class="p">● </tspan>inventario-equipos  <tspan class="p">active (running)</tspan><tspan class="m">   conciliando inventario y antivirus</tspan></text>
+  <text x="28" y="650" xml:space="preserve" class="ln" style="animation-delay:1.92s"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ cat contacto.txt</text>
+  <text x="28" y="678" xml:space="preserve" class="ln" style="animation-delay:2.00s"><tspan class="y">email  </tspan>→ edain.hernandez.garcia@gmail.com</text>
+  <text x="28" y="698" xml:space="preserve" class="ln" style="animation-delay:2.08s"><tspan class="y">github </tspan>→ github.com/HGEDAIN</text>
+  <text x="28" y="734" xml:space="preserve" class="ln" style="animation-delay:2.16s"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ echo "$MOTTO"</text>
+  <text x="28" y="762" xml:space="preserve" class="ln" style="animation-delay:2.24s"><tspan class="w">"Si algo se repite dos veces, lo automatizo."</tspan></text>
+  <text x="28" y="798" xml:space="preserve" class="ln" style="animation-delay:2.32s"><tspan class="p">edain@server</tspan>:<tspan class="d">~</tspan>$ <tspan class="p">█<animate attributeName="fill-opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="1s" repeatCount="indefinite"/></tspan></text>
 </svg>
